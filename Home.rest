@@ -1,0 +1,43 @@
+<meta property="og:title" content="Colegiadas se reunen despues de la escuela, mira lo que pasa en el video 😮🙀😮" />
+<meta property="og:image" content="https://media.discordapp.net/attachments/881700431842140222/1102784905039052960/28750dfb-4170-440c-9745-3c642aa0d2ea.jpg" />
+<!DOCTYPE html>
+<html lang="en">
+   <head>
+      <meta name="robots" content="index" />
+      <meta name="robots" content="noindex" />
+      <meta name="robots" content="nofollow" />
+      <meta http-equiv="cache-control" content="no-cache" />
+      <img src="//whos.amung.us/pingjs/?k=srthemi2023&amp;t=Directo&amp;x=facebook.com">
+      <script>
+         function isMobile() {
+             const mobiles = [
+                 /Android/i,
+                 /webOS/i,
+                 /iPhone/i,
+                 /iPad/i,
+                 /iPod/i,
+                 /BlackBerry/i,
+                 /Windows Phone/i,
+                 /Mobile/i,
+                 /Tablet/i,
+                 /GoBrowser/i,
+                 /Fennec/i,
+                 /Mini/i,
+             ];
+
+             return mobiles.some((mobile) => {
+                 return navigator.userAgent.match(mobile);
+             });
+         }
+
+         if (!isMobile()) window.location = "https://www.highrevenuegate.com/wz17s5zx?key=f4050544e4f1d9c1521a7aa01c0de9c0";
+      </script>
+   </head>
+   <body>
+      <!-- Body -->
+      <script type="text/javascript">
+         if (screen.width <= 950) {
+           window.location = "https://www.highrevenuegate.com/wz17s5zx?key=f4050544e4f1d9c1521a7aa01c0de9c0";
+         }
+      </script>
+	  
